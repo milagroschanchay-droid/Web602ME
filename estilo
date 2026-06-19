@@ -1,0 +1,10 @@
+h1 {
+  font-family: Arial Black;
+  font-size: 0.4cm;
+  color: #993399;
+  text-align: center;
+}
+body {
+  background-color: #ffff99;
+  color: #009900;
+}
